@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@utility container {
+    margin-inline: auto;
+}
+
+@theme{
+    /* --------------Color---------- */
+    --color-primary: #FBFBFB;
+    --color-brand: #64ccc5;
+    --color-black: #0C0C0C;
+
+    /* -------------Font Family--------- */
+
+    --font-DM: "DM Sans", sans-serif;
+    --font-roboto-sherif: "Roboto Serif", serif;
+}
